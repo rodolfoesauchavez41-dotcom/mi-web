@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <!-- -->
+    <title>ENCUESTA COMPLETA</title><!---->
+    <link rel="stylesheet"
+href="styles.css">
+</head>
+<body>
+
+    <div class="contenedor">
+
+    
+
+    <h1>ENCUESTA RAPIDA</h1>
+    <h2>RESPONDA CON SINCERIDAD</h2>
+
+    <p>CUAL ES TU COMIDA FAVORITA?</p>
+
+    <select id="pregunta1">
+
+        <option value="">selecciona</option>
+        <option value="tacos">tacos</option>
+        <option value="pizza">pizza</option>
+        
+
+    </select>    
+
+    <p>CUAL ES TU BEBIDA FAVORITA?</p>
+    <select id="pregunta2">
+        <option value="">selecciona</option>
+        
+        <option value="monster">monster</option>
+        <option value="volt">volt</option>
+        <option value="amper">amper</option>
+     
+    </select>
+ 
+   
+   <button class="bt1" onclick="enviar()">enviar</button>
+   <button class="bt2" onclick="borrar()">borrar</button>
+   
+   <h2>RESPUESTAS:</h2>
+   <ul id="lista"></ul>
+   <p id="mensaje-vacio"></p>
+   <h3>TOTAL DE RESPUESTAS: <span id="contador">0</span></h3>
+
+   <img src="descarga.webp" alt="Descripción de la imagen">
+
+   <script src="script.js"></script>
+   <h6>TOTAL DE RESPUESTAS: <span id="contador">0</span></h6>
+
+    </div>
+</body>
+</html>

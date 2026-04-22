@@ -1,0 +1,39 @@
+body {
+    background-color: #121212;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+select, button { 
+    width: 100%;/*INDICA QUE TAN GRANDE ES TODO EN GENERAL*/
+    margin: 25px 0;/*ME INDICA QUE TAN SEPARADAS ESTAN LAS COSAS A LO LARGO*/
+    padding: 10px;/*INDICA QUE TAN GRANDE ES EL MARCO DE LAS COSAS*/
+    border-radius: 50px;/*LE DA FORMA A LOS MARCOS*/
+    border: none;
+}
+
+button {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgb(94, 26, 184);/*ESTO CAMBIA EL COLOR DEL MARCO DEL BOTON*/
+    color: rgba(0, 255, 191, 0.671);/* ESTO CAMBIA EL COLOR DEL NOMBRE DEL BOTON*/
+    cursor: pointer;
+}
+
+/*ESTO CAMBIA EL FONDO DEL BOTON CUANDO LO SELECCIONAS */
+button:hover {
+    background-color: aquamarine;
+    
+}
+
